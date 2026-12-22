@@ -45,3 +45,5 @@ vpi-dark stats
 ## License
 
 MIT License — VPi Solutions (Aberdeen, Scotland).
+
+> **Licensing Boundary:** The MIT License applies strictly to this open-source `vpi-dark-cli` client utility. The hosted VPI Going Dark server engine (Rust `mlock` + Zig `XChaCha20` + Go), White-Label Partner Studio, and Veritempus attestation infrastructure remain proprietary to VPi Solutions (Aberdeen, Scotland).
