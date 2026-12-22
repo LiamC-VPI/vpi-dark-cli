@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vpi-dark-cli"
+version = "1.0.1"
+description = "Zero-Disk Volatile mlock() RAM Secret Vault & Canary Tripwire CLI for VPI Going Dark"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Liam Chillery", email = "liamchillery9@outlook.com"}]
+keywords = ["security", "encryption", "zero-knowledge", "opentimestamps", "devsecops", "canary", "cli"]
+classifiers = ["Development Status :: 5 - Production/Stable", "Environment :: Console", "Intended Audience :: Developers", "License :: OSI Approved :: MIT License", "Programming Language :: Python :: 3", "Topic :: Security :: Cryptography"]
+
+[project.optional-dependencies]
+crypto = ["cryptography>=41.0"]
+
+[project.urls]
+Homepage = "https://dark.vpihive.com"
+Documentation = "https://dark.vpihive.com/architecture"
+Repository = "https://github.com"
+
+[project.scripts]
+vpi-dark = "vpi_dark_cli.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["vpi_dark_cli*"]

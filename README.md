@@ -28,6 +28,12 @@ Official command-line client for **[VPI Going Dark](https://dark.vpihive.com)** 
 ## Quickstart
 
 ```bash
+pip install "vpi-dark-cli[crypto] @ git+https://github.com"
+```
+
+Or clone directly:
+
+```bash
 git clone https://github.comLiamC-VPI/vpi-dark-cli.git
 cd vpi-dark-cli
 ./install.sh
