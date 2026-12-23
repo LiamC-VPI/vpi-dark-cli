@@ -1,7 +1,7 @@
 # VPI Going Dark CLI (`vpi-dark`)
 
-[![Release](https://shields.ioLiamC-VPI/vpi-dark-cli?color=f59e0b&label=release)](https://github.comLiamC-VPI/vpi-dark-cli/releases)
-[![CLI Smoke Check](https://github.comLiamC-VPI/vpi-dark-cli/actions/workflows/ci.yml/badge.svg)](https://github.comLiamC-VPI/vpi-dark-cli/actions/workflows/ci.yml)
+[![Release](https://shields.ioLiamC-VPI/vpi-dark-cli?color=f59e0b&label=release)](https://github.com/LiamC-VPI/vpi-dark-cli/releases)
+[![CLI Smoke Check](https://github.com/LiamC-VPI/vpi-dark-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/LiamC-VPI/vpi-dark-cli/actions/workflows/ci.yml)
 [![License: MIT](https://shields.io)](LICENSE)
 [![Zero-Disk RAM](https://shields.io)](https://dark.vpihive.com/architecture)
 
@@ -28,13 +28,13 @@ Official command-line client for **[VPI Going Dark](https://dark.vpihive.com)** 
 ## Quickstart
 
 ```bash
-pip install "vpi-dark-cli[crypto] @ git+https://github.com"
+pip install "vpi-dark-cli[crypto] @ git+https://github.com/LiamC-VPI/vpi-dark-cli.git"
 ```
 
 Or clone directly:
 
 ```bash
-git clone https://github.comLiamC-VPI/vpi-dark-cli.git
+git clone https://github.com/LiamC-VPI/vpi-dark-cli.git
 cd vpi-dark-cli
 ./install.sh
 ```
